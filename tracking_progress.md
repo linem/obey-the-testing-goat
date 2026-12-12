@@ -5,3 +5,4 @@
 - Chapter 5: done
 - Chapter 6: done
 - Chapter 7: done
+- Chapter 8.4 and a bit: done
